@@ -8,7 +8,7 @@
 * inicializálás - initialize: Memóriaterület felkészítése a használatra. Például a memóriaszemét kiürítése, függvények kódjának beírása a memóriába
 * szimbolikus állandó: Rövid, egy sorban elférő kód, szöveg, szám elnevezése #define segítségével
 # Case-ek
-# _Megj: a használata egy szubjektív lista, ez az én személyes ajánlásom_
+_Megj: a használata egy szubjektív lista, ez az én személyes ajánlásom_
 * PascalCase: szavak elején és szóközök helye után nagybetű. **Használat**: osztályok, interface-ek, mezők, függvények neve
 * camelCase: szó eleje kisbetű, szóközök helye után nagybetű. **Használat**: változók nevei
 * snake_case: minden kisbetű, szóközök helyén alsó vonal. **Használat**: fájlok elnevezése
