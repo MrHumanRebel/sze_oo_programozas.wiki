@@ -7,6 +7,7 @@
 * destruktor - destructor: Osztályok életében utoljára lefutó kódrészlet, ez végzi a memóriaterület felszabadítását
 * inicializálás - initialize: Memóriaterület felkészítése a használatra. Például a memóriaszemét kiürítése, függvények kódjának beírása a memóriába
 * szimbolikus állandó: Rövid, egy sorban elférő kód, szöveg, szám elnevezése #define segítségével
+* egységbe zárás: Szorosan összetartozó adatok, függvények közös névtér alá berendezése
 # Case-ek
 _Megj: a használata egy szubjektív lista, ez az én személyes ajánlásom_
 * PascalCase: szavak elején és szóközök helye után nagybetű. **Használat**: osztályok, interface-ek, mezők, függvények neve
